@@ -256,7 +256,7 @@ public final class TalismanListener implements Listener {
         double z = clicked.getZ() + 0.5;
         double y;
 
-        Vector point = event.getInteractionPoint();
+        Location point = event.getInteractionPoint();
 
         switch (face) {
             case UP -> y = (point != null ? point.getY() : clicked.getY() + 1.0) + 0.001;
